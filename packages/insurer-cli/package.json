@@ -1,0 +1,29 @@
+{
+  "name": "@insurance-arkade/insurer-cli",
+  "version": "0.1.0",
+  "description": "CLI tool for insurance company operations",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "insurer": "./bin/insurer.js"
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "start": "node ./bin/insurer.js",
+    "test": "vitest run",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@insurance-arkade/core": "workspace:*",
+    "@arkade-os/sdk": "^0.3.10",
+    "@scure/base": "^1.1.0",
+    "commander": "^11.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  }
+}

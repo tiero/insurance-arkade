@@ -1,0 +1,30 @@
+{
+  "name": "@insurance-arkade/core",
+  "version": "0.1.0",
+  "description": "Core library for insurance collateral tapscript and policy management",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "clean": "rm -rf dist"
+  },
+  "dependencies": {
+    "@arkade-os/sdk": "^0.3.10",
+    "@scure/base": "^1.1.0",
+    "@scure/btc-signer": "^1.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.0",
+    "vitest": "^1.0.0"
+  }
+}
